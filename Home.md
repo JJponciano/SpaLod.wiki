@@ -1,1 +1,1 @@
-Welcome to the SpaLod wiki!
+Developing an AI for geospatial classification
