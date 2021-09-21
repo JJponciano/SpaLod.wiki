@@ -12,9 +12,9 @@ Developing an AI for geospatial classification
 
 * Installing protege 
 
-###Reasoners
+### Reasoners
 
-###What is a reasoner
+### What is a reasoner
 
 ###The reasoner we recommend
 
