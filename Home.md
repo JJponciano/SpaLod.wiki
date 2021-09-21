@@ -16,5 +16,5 @@ Developing an AI for geospatial classification
 
 ### What is a reasoner
 
-###The reasoner we recommend
+### The reasoner we recommend
 
