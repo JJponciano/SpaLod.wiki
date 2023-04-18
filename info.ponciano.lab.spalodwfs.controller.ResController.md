@@ -4,7 +4,31 @@ This controller provides functionality to manage and manipulate RDF data with su
 
 ## Endpoints
 
-### 1. Update
+### READ
+Read data stored in the triplestore or on other remote triplestores.
+
+**URL:** `/api/sparql-select`
+
+**Method:** `POST`
+
+**Content-Type:** `application/json`
+
+**Payload:**
+
+```json
+{
+  "query": "<operation>",
+  "triplestore": "http://query.wikidata.org/sparql"
+  }
+}
+```
+
+Example:
+```bash
+ curl -X POST http://localhost:8081/api/sparql-select -H 'Content-type:application/json' -d '{"query":"SELECT ?s ?p ?o WHERE{ ?s ?p ?o}" , "triplestore": ""}'
+```
+
+### Update
 
 Updates the local file with the given triple operation (add, modify, or remove).
 
