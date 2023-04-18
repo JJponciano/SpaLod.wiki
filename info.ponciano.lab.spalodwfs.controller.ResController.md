@@ -26,6 +26,7 @@ Read data stored in the triplestore or on other remote triplestores.
 Example:
 ```bash
  curl -X POST http://localhost:8081/api/sparql-select -H 'Content-type:application/json' -d '{"query":"SELECT ?s ?p ?o WHERE{ ?s ?p ?o}" , "triplestore": ""}'
+curl -X POST http://localhost:8081/api/sparql-select -H 'Content-type:application/json' -d '{"query": "SELECT ?item ?itemLabel WHERE { ?item wdt:P31 wd:Q146. SERVICE wikibase:label { bd:serviceParam wikibase:language \"[AUTO_LANGUAGE],en\". } }", "triplestore": "http://query.wikidata.org/sparql"}'
 ```
 
 ### Update
